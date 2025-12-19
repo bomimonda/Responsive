@@ -1,7 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   reactStrictMode: true,
+
+  images: {
+    domains: ["preview.colorlib.com"],
+  },
 };
 
 export default nextConfig;
